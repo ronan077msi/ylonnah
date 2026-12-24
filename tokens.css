@@ -1,0 +1,33 @@
+:root {
+  color-scheme: light;
+  --space-3xs: 2px;
+  --space-2xs: 4px;
+  --space-xs: 8px;
+  --space-sm: 12px;
+  --space-md: 16px;
+  --space-lg: 24px;
+  --space-xl: 40px;
+  --space-2xl: 64px;
+  --space-3xl: 96px;
+  --ease-out: cubic-bezier(0.23, 1, 0.32, 1);
+  --ease-in-out: cubic-bezier(0.77, 0, 0.175, 1);
+  --dur-short: 220ms;
+  --dur-long: 420ms;
+  --color-paper: oklch(96% 0.024 91);
+  --color-paper-2: oklch(92% 0.028 88);
+  --color-field: oklch(26% 0.065 20);
+  --color-ink: oklch(24% 0.035 150);
+  --color-ink-2: oklch(35% 0.03 145);
+  --color-muted: oklch(49% 0.025 130);
+  --color-rule: oklch(79% 0.06 82);
+  --color-pine: oklch(43% 0.105 150);
+  --color-pine-dark: oklch(30% 0.075 150);
+  --color-berry: oklch(54% 0.16 25);
+  --color-gold: oklch(70% 0.14 82);
+  --color-gold-dark: oklch(48% 0.1 75);
+  --color-snow: oklch(97% 0.015 95);
+  --font-display: "Cormorant Garamond", Georgia, serif;
+  --font-body: "Cormorant Garamond", Georgia, serif;
+  --font-utility: "Barlow", ui-sans-serif, sans-serif;
+  --font-signature: "Allura", cursive;
+}

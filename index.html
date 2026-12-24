@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#482329">
+    <meta name="description" content="Une lettre de Noël pour Ylonnah, écrite avec sincérité et tendresse.">
+    <title>Joyeux Noël Ylonnah !</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Allura&family=Barlow:wght@400;500&family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400;1,500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./page.css">
+  </head>
+  <body>
+    <main class="page-frame">
+      <article class="letter" aria-labelledby="letter-title">
+        <header class="letterhead">
+          <div class="letterhead__sender">
+            <p>Ronan</p>
+            <span>Décembre 2026</span>
+          </div>
+          <p class="letterhead__years">2026 <span>/</span> 2027</p>
+        </header>
+
+        <p class="letter__recipient">Pour Ylonnah</p>
+        <h1 id="letter-title">Joyeux Noël Ylonnah ! <span class="letter__emojis" aria-hidden="true">🎄✨</span><span class="love-hearts" aria-hidden="true"><span>♡</span><span>♡</span></span></h1>
+        <p class="letter__opening">En cette soirée de fête, je voulais prendre un vrai moment pour t’écrire quelque chose de sincère.</p>
+        <div class="letter__rule" aria-hidden="true"></div>
+
+        <div class="letter__body">
+          <p>La toute première fois que je t’ai vue, je n’aurais jamais imaginé que tu étais une fille aussi marrante, cool et attachante — et encore moins que j’allais tomber amoureux de toi. Puis il y a eu cette deuxième fois, lors de notre sortie de promo : quand je t’ai aperçue, je me suis tout de suite dit que je t’avais déjà vue quelque part.</p>
+          <p>Au début, je ne pensais pas que ça irait aussi loin. Mais après avoir pris le temps de chercher un peu à en savoir plus sur toi, mon intérêt et mes sentiments n’ont fait que grandir sans cesse. Quand je suis tombé sur ton profil et qu’on a commencé à discuter depuis hier, ça n’a fait que confirmer ce que je ressentais déjà.</p>
+          <p>Je te souhaite de passer un merveilleux Noël, rempli de joie et de beaux moments. De mon côté, j’ai vraiment hâte qu’on se voie très bientôt. Sache que je t’aime, Ylonnah ❤️✨</p>
+          <p>Pense bien à ta réponse… je suis sûr que tu ne le regretteras pas 😉</p>
+          <p class="letter__music">All I want for Christmas is you 🎶🎄</p>
+        </div>
+
+        <footer class="letter__closing">
+          <span class="letter__signature">Ronan</span>
+          <span class="letter__signature-note">Bera 60</span>
+        </footer>
+      </article>
+
+      <div class="seasonal-scene" aria-hidden="true">
+        <svg class="seasonal-scene__tree" viewBox="0 0 120 160" focusable="false">
+          <path class="seasonal-scene__star" d="m60 8 4 9 10 1-7 7 2 10-9-5-9 5 2-10-7-7 10-1z" />
+          <path class="seasonal-scene__foliage" d="M60 27 40 56h11L31 82h13L22 108h29v29h18v-29h29L76 82h13L69 56h11z" />
+          <path class="seasonal-scene__trunk" d="M54 137h12v14H54z" />
+          <circle class="seasonal-scene__light seasonal-scene__light--gold" cx="60" cy="48" r="2.4" />
+          <circle class="seasonal-scene__light seasonal-scene__light--snow" cx="48" cy="73" r="2.2" />
+          <circle class="seasonal-scene__light seasonal-scene__light--berry" cx="72" cy="89" r="2.5" />
+          <circle class="seasonal-scene__light seasonal-scene__light--gold" cx="48" cy="101" r="2.2" />
+          <circle class="seasonal-scene__light seasonal-scene__light--snow" cx="69" cy="117" r="2.2" />
+        </svg>
+        <svg class="seasonal-scene__snowman" viewBox="0 0 120 160" focusable="false">
+          <path class="seasonal-scene__arm" d="m37 77-16-13m16 9-10 9m56-5 16-13m-16 9 10 9" />
+          <circle class="seasonal-scene__snow" cx="60" cy="112" r="30" />
+          <circle class="seasonal-scene__snow" cx="60" cy="71" r="23" />
+          <circle class="seasonal-scene__snow" cx="60" cy="37" r="17" />
+          <path class="seasonal-scene__hat" d="M43 31V17h34v14M39 31h42" />
+          <path class="seasonal-scene__scarf" d="M39 56c12 6 30 6 42 0v9c-12 7-30 7-42 0z" />
+          <path class="seasonal-scene__nose" d="m60 38 15 4-15 4z" />
+          <circle class="seasonal-scene__face" cx="54" cy="34" r="1.8" />
+          <circle class="seasonal-scene__face" cx="65" cy="34" r="1.8" />
+          <circle class="seasonal-scene__button" cx="60" cy="77" r="2.2" />
+          <circle class="seasonal-scene__button" cx="60" cy="89" r="2.2" />
+          <circle class="seasonal-scene__button" cx="60" cy="111" r="2.4" />
+          <circle class="seasonal-scene__button" cx="60" cy="124" r="2.4" />
+        </svg>
+      </div>
+    </main>
+
+    <audio id="holiday-audio" preload="none" src="./justin-mistletoe.mp3"></audio>
+    <audio id="new-year-audio" preload="none" src="./nouvel-an-suite.mp3"></audio>
+    <script>
+      const holidayAudio = document.getElementById("holiday-audio");
+      const newYearAudio = document.getElementById("new-year-audio");
+      let holidayAudioStarting = false;
+      let holidayAudioStarted = false;
+
+      function startHolidayAudio() {
+        if (holidayAudioStarting || holidayAudioStarted) return;
+        holidayAudioStarting = true;
+
+        try {
+          const playback = holidayAudio.play();
+          if (playback && typeof playback.then === "function") {
+            playback.then(() => {
+              holidayAudioStarted = true;
+              removeStartListeners();
+              newYearAudio.load();
+            }).catch(() => {
+              holidayAudioStarting = false;
+            });
+          } else {
+            holidayAudioStarted = true;
+            removeStartListeners();
+          }
+        } catch {
+          holidayAudioStarting = false;
+        }
+      }
+
+      function removeStartListeners() {
+        document.removeEventListener("pointerdown", startHolidayAudio);
+        document.removeEventListener("click", startHolidayAudio);
+        document.removeEventListener("keydown", startHolidayAudio);
+      }
+
+      document.addEventListener("pointerdown", startHolidayAudio, { passive: true });
+      document.addEventListener("click", startHolidayAudio);
+      document.addEventListener("keydown", startHolidayAudio);
+
+      holidayAudio.addEventListener("ended", () => {
+        newYearAudio.currentTime = 0;
+        newYearAudio.play().catch(() => {});
+      });
+    </script>
+  </body>
+</html>
